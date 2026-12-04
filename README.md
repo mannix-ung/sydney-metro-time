@@ -1,5 +1,5 @@
 # Sydney Metro Punctuality
-**Dashboard:** [Sydney Metro Reliability on Tableau Public](https://public.tableau.com:9443/views/SydneyMetropunctuality/SydneyMetropunctuality?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+**Dashboard:** [Sydney Metro Reliability on Tableau Public]([https://public.tableau.com/views/SydneyMetropunctuality/SydneyMetropunctuality]))
 How punctual is Sydney Metro, and when and where do delays happen?
 
 This project analyses three months of real-time Sydney Metro North West Line data
