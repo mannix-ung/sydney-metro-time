@@ -5,7 +5,8 @@ select day_type as day, COUNT(DISTINCT f.service_date) as num_days,
         ROUND(AVG(arrival_delay)) as delay_sec
 from final_arrivals as f
 join dates d on f.service_date = d.service_date
-where d.has_data = 1
+JOIN day_quality q ON f.service_date = q.service_date
+where d.has_data = 1 AND q.data_issue = 0
 group by day_type
 order by case day_type
          when 'Public holiday' then 1

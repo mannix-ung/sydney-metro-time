@@ -40,3 +40,12 @@ SELECT *,
            ELSE 'Short trip'
        END AS direction
 FROM trips;
+
+-- View shows day quality
+DROP VIEW IF EXISTS day_quality;
+CREATE VIEW day_quality AS
+SELECT service_date,
+       AVG(arrival_delay) AS avg_delay,
+       ABS(AVG(arrival_delay)) > 90 AS data_issue
+FROM final_arrivals
+GROUP BY service_date; 

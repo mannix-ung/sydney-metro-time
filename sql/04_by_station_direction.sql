@@ -5,6 +5,7 @@ select f.station, f.direction,
     ROUND(AVG(arrival_delay)) as delay_sec
 from arrivals_dir as f
 join dates d on f.service_date = d.service_date
-where d.has_data = 1 and f.direction != 'Short trip'
+JOIN day_quality q ON f.service_date = q.service_date
+where d.has_data = 1 and f.direction != 'Short trip' AND q.data_issue = 0
 group by f.station, f.direction
 order by f.direction, percentage_ontime
