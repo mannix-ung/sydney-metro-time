@@ -1,11 +1,13 @@
 # Sydney Metro Punctuality
-**Dashboard:** [Sydney Metro Reliability on Tableau Public]([https://public.tableau.com/views/SydneyMetropunctuality/SydneyMetropunctuality]))
+
 How punctual is Sydney Metro, and when and where do delays happen?
 
 This project analyses three months of real-time Sydney Metro North West Line data
 (April–June 2022, Tallawong to Chatswood) published by Transport for NSW.
 
-> **Status: v2 complete:** SQL analysis and Tableau dashboard.
+> **Status: v2 complete.** SQL analysis and Tableau dashboard.
+
+**Dashboard:** [Sydney Metro Reliability on Tableau Public](https://public.tableau.com/views/SydneyMetropunctuality/SydneyMetropunctuality)
 
 ## v2: SQL analysis (Dec 2026)
 v2 rebuilds the analysis in a SQLite database. Cleaning is done with SQL views, the analysis uses joins, CTEs and window functions (LAG, RANK, rolling averages), and the results are exported to CSV for a Tableau dashboard.
