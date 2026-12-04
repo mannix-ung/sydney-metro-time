@@ -1,0 +1,23 @@
+station,direction,prev_station,num_segments,pct_gain_over_1,delay_sec
+Epping,To Chatswood,Cherrybrook,11237,0.58,-17.0
+Tallawong,To Tallawong,Rouse Hill,11564,0.37,33.0
+Cherrybrook,To Chatswood,Castle Hill,11236,0.31,40.0
+Cherrybrook,To Tallawong,Epping,11554,0.18,34.0
+Chatswood,To Chatswood,North Ryde,11245,0.14,22.0
+Hills Showground,To Tallawong,Castle Hill,11559,0.12,40.0
+Bella Vista,To Chatswood,Kellyville,11234,0.11,27.0
+Castle Hill,To Tallawong,Cherrybrook,11555,0.08,-21.0
+Macquarie Park,To Chatswood,Macquarie University,11243,0.06,-9.0
+Macquarie University,To Chatswood,Epping,11242,0.05,-27.0
+Kellyville,To Chatswood,Rouse Hill,11229,0.05,-13.0
+Norwest,To Chatswood,Bella Vista,11234,0.04,-23.0
+Macquarie Park,To Tallawong,North Ryde,11557,0.04,-4.0
+North Ryde,To Chatswood,Macquarie Park,11244,0.03,-5.0
+Hills Showground,To Chatswood,Norwest,11235,0.03,36.0
+Epping,To Tallawong,Macquarie University,11557,0.03,-25.0
+Bella Vista,To Tallawong,Norwest,11561,0.03,32.0
+Castle Hill,To Chatswood,Hills Showground,11237,0.02,-34.0
+Rouse Hill,To Tallawong,Kellyville,11563,0.02,-11.0
+Kellyville,To Tallawong,Bella Vista,11562,0.01,-34.0
+Norwest,To Tallawong,Hills Showground,11558,0.01,-24.0
+Macquarie University,To Tallawong,Macquarie Park,11558,0.01,-6.0

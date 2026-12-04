@@ -1,0 +1,6 @@
+day,num_days,num_arrivals,percentage_ontime,percentage_late,percentage_early,delay_sec
+Public holiday,6,17082,93.5,0.2,6.3,-28.0
+Friday,10,40004,92.4,1.8,5.8,-23.0
+Saturday,8,23724,90.9,0.9,8.2,-23.0
+Sunday,8,22031,96.2,0.7,3.1,-17.0
+Weekday,45,171207,92.5,1.8,5.6,-21.0

@@ -1,0 +1,14 @@
+station,num_days,num_arrivals,percentage_ontime,percentage_late,percentage_early,delay_sec
+Epping,77,22845,55.7,1.6,42.7,-29.0
+Castle Hill,77,22844,90.7,1.4,7.9,-34.0
+Rouse Hill,77,22836,95.2,1.5,3.4,-29.0
+Tallawong,77,11565,96.5,2.5,1.0,-5.0
+Chatswood,77,11248,96.6,1.0,2.4,-23.0
+Kellyville,77,22836,96.6,1.5,1.9,-30.0
+Norwest,77,22835,96.7,1.5,1.8,-27.0
+Bella Vista,77,22835,96.8,1.7,1.5,1.0
+Cherrybrook,77,22840,96.8,1.7,1.5,-3.0
+Hills Showground,77,22838,96.8,1.7,1.5,3.0
+Macquarie Park,77,22845,97.0,1.4,1.6,-31.0
+Macquarie University,77,22844,97.0,1.5,1.6,-30.0
+North Ryde,77,22837,97.0,1.4,1.6,-32.0

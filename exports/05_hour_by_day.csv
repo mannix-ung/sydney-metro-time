@@ -1,0 +1,113 @@
+day_type,hour,num_arrivals,percentage_ontime
+Friday,0,501,88.6
+Friday,4,160,100.0
+Friday,5,1149,94.3
+Friday,6,1665,88.9
+Friday,7,2742,90.1
+Friday,8,3063,92.9
+Friday,9,2839,91.8
+Friday,10,1765,88.0
+Friday,11,1441,87.6
+Friday,12,1440,86.9
+Friday,13,1440,86.4
+Friday,14,1440,86.6
+Friday,15,2120,92.8
+Friday,16,3120,95.9
+Friday,17,3269,95.9
+Friday,18,3351,94.6
+Friday,19,2805,95.0
+Friday,20,1599,96.4
+Friday,21,1440,95.1
+Friday,22,1397,94.8
+Friday,23,1258,92.8
+Public holiday,0,674,80.4
+Public holiday,1,508,70.9
+Public holiday,2,98,79.6
+Public holiday,3,143,95.1
+Public holiday,4,224,96.9
+Public holiday,5,665,95.8
+Public holiday,6,865,93.3
+Public holiday,7,862,93.9
+Public holiday,8,865,94.9
+Public holiday,9,863,94.7
+Public holiday,10,721,95.4
+Public holiday,11,720,95.0
+Public holiday,12,719,94.6
+Public holiday,13,780,94.9
+Public holiday,14,864,95.4
+Public holiday,15,864,95.3
+Public holiday,16,864,94.4
+Public holiday,17,866,95.0
+Public holiday,18,862,94.9
+Public holiday,19,864,94.8
+Public holiday,20,864,95.9
+Public holiday,21,864,94.8
+Public holiday,22,823,95.0
+Public holiday,23,640,94.4
+Saturday,0,1107,62.1
+Saturday,1,812,22.4
+Saturday,2,110,0.0
+Saturday,4,128,100.0
+Saturday,5,831,96.1
+Saturday,6,1153,92.2
+Saturday,7,1151,95.0
+Saturday,8,1153,95.7
+Saturday,9,1151,95.8
+Saturday,10,1153,95.8
+Saturday,11,1151,95.8
+Saturday,12,1154,95.3
+Saturday,13,1150,95.7
+Saturday,14,1152,95.4
+Saturday,15,1152,95.7
+Saturday,16,1152,96.0
+Saturday,17,1153,95.8
+Saturday,18,1151,95.9
+Saturday,19,1151,95.7
+Saturday,20,1154,95.7
+Saturday,21,1151,95.0
+Saturday,22,1152,94.2
+Saturday,23,1152,95.9
+Sunday,0,776,84.8
+Sunday,1,776,86.2
+Sunday,2,108,96.3
+Sunday,4,128,100.0
+Sunday,5,829,97.5
+Sunday,6,1142,95.7
+Sunday,7,1150,97.0
+Sunday,8,1151,97.5
+Sunday,9,1153,95.6
+Sunday,10,1152,97.4
+Sunday,11,1152,97.0
+Sunday,12,1152,97.1
+Sunday,13,1153,96.8
+Sunday,14,1150,97.2
+Sunday,15,1153,97.2
+Sunday,16,1152,97.6
+Sunday,17,1153,97.7
+Sunday,18,1151,96.9
+Sunday,19,1151,97.6
+Sunday,20,1154,97.5
+Sunday,21,1118,95.3
+Sunday,22,746,96.9
+Sunday,23,281,96.8
+Weekday,0,835,91.0
+Weekday,4,719,100.0
+Weekday,5,5178,95.1
+Weekday,6,7733,94.6
+Weekday,7,13454,94.6
+Weekday,8,15532,94.2
+Weekday,9,13496,94.1
+Weekday,10,8186,92.0
+Weekday,11,6398,89.8
+Weekday,12,6471,89.4
+Weekday,13,6417,86.8
+Weekday,14,6450,87.0
+Weekday,15,9040,94.8
+Weekday,16,14097,94.6
+Weekday,17,14038,93.7
+Weekday,18,12948,94.3
+Weekday,19,9623,93.6
+Weekday,20,6474,88.9
+Weekday,21,6455,87.8
+Weekday,22,4872,87.2
+Weekday,23,2791,86.9
