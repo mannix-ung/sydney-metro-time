@@ -5,7 +5,17 @@ How punctual is Sydney Metro, and when and where do delays happen?
 This project analyses three months of real-time Sydney Metro North West Line data
 (April–June 2022, Tallawong to Chatswood) published by Transport for NSW.
 
-> **Status: complete (v1).** Data collection, cleaning and analysis are done. Ideas for a v2 are listed below.
+> **Status: v2 in progress.** v1 (pandas) is complete. v2 adds the SQL analysis below; the Tableau dashboard is next.
+
+## v2: SQL analysis (Dec 2026)
+v2 rebuilds the analysis in a SQLite database. Cleaning is done with SQL views, the analysis uses joins, CTEs and window functions (LAG, RANK, rolling averages), and the results are exported to CSV for a Tableau dashboard.
+
+After cleaning and removing suspect days: 274,048 arrivals over 77 days, **92.7%** within 1 minute of the timetable, **97.9%** within 5 minutes, and only **1.6%** more than a minute late.
+
+### Findings for operations
+1. **Epping northbound trains arrive early and wait.** Going towards Tallawong, only 15.7% of trains arrive at Epping on time and 82.4% arrive more than a minute early. But 96.7% depart on time, so Epping is working as a timing point: trains get there early and wait for their departure time. Operations could review whether this buffer is needed. Cutting it would speed up northbound journeys, and if it stays, the timetable could show the real arrival time.
+2. **Weekday evenings are the least reliable time.** On weekdays, on-time drops from 93.6% at 7pm to 88.9% at 8pm and 86.9% at 11pm, while Friday and Sunday evenings stay around 95–96%. The data doesn't show why, so I'd compare this against evening incident or maintenance logs.
+3. **A few bad data days can change the conclusion.** 20 June has no arrival or departure times, and 10 days look like they were compared against the wrong timetable (the whole day is shifted by more than 90 seconds). Before I removed them, Saturday looked like the worst day (80.5% on time); after, it was 90.9% and every day type was 91–96%. Any reliability report should check the feed against the timetable that was actually running.
 
 ## Data
 
@@ -17,7 +27,7 @@ This project analyses three months of real-time Sydney Metro North West Line dat
   script keeps only the **last prediction for each trip at each stop**, which shrinks a
   day to about 4,500 rows (~360,000 rows for the whole period).
 
-## Findings
+## v1 findings (pandas)
 
 Based on 89 days of real-time data (1 Apr – 30 Jun 2022): about 26,500 trips and 297,000 arrivals after cleaning.
 
@@ -54,6 +64,9 @@ Based on 89 days of real-time data (1 Apr – 30 Jun 2022): about 26,500 trips a
   150–300 seconds (early or late) with a standard deviation under 60 seconds. These thresholds
   come from the histogram and the 4-minute peak headway, not from an official definition.
 - **Missing days.** 9–10 April and 26 June had no usable data.
+- **Suspect days (v2).** 20 June (no times) and 10 days with a whole-day shift of more than 
+    90 seconds were excluded. I couldn't confirm trackwork or special timetables on those dates, 
+    so they're "suspected" timetable mismatches.
 
 ## What I'd do next
 
@@ -63,9 +76,9 @@ Based on 89 days of real-time data (1 Apr – 30 Jun 2022): about 26,500 trips a
 
 ## How this was built
 
-I used Claude (an AI assistant) as a coding assistant and tutor on this project. I chose the
-questions, ran and checked every step, and then rewrote the core functions (the daily reduction
+ I chose the questions, ran and checked every step, and then rewrote the core functions (the daily reduction
 and the mis-matched trip detection) myself so that I can explain all of the code.
+I used Claude (an AI assistant) as a coding assistant and tutor on this project.
 
 ## How to run it
 
@@ -77,13 +90,22 @@ and the mis-matched trip detection) myself so that I can explain all of the code
    ```
 3. Download and reduce the data: `python download_metro.py`
    (takes a while; it's safe to stop and re-run)
-4. Open `table.ipynb` to see the analysis.
-
+4. Open `table.ipynb` to see the v1 analysis.
+5. Build the database: `python build.py`
+6. Export the SQL results: `python export.py`
+7. Open `analysis.ipynb` to see the v2 checks and findings.
+   
 ## Files
 
 | File | What it does |
 |---|---|
 | `probe_historical.py` | Checks which dates in the archive actually contain data |
 | `download_metro.py` | Downloads April–June 2022 and shrinks each day to one row per trip per stop |
-| `table.ipynb` | Cleaning, exploration and charts |
+| `table.ipynb` | v1: cleaning, exploration and charts (pandas) |
 | `figures/` | Charts used in this README |
+| `build.py` | v2: loads the daily CSVs and the timetable into `data/metro.db` and creates the views |
+| `sql/views.sql` | Cleaning views: removes outliers and mis-matched trips, adds direction and day quality |
+| `sql/00–07_*.sql` | Analysis queries (KPIs, by hour, day type, station, direction, heatmap, delay gained, worst days) |
+| `export.py` | Runs each query and saves the result to `exports/` |
+| `exports/` | CSV results used by the Tableau dashboard |
+| `analysis.ipynb` | v2: data checks and findings for each query |
